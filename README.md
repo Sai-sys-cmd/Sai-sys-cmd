@@ -1,32 +1,43 @@
-<a href="https://sai-sys-cmd.github.io/"><img src="images/name.svg" width="100%" alt="Sai Khandavilli"></a>
+<a href="https://sai-sys-cmd.github.io/"><img src="images/banner.webp" width="100%" alt="Sai Khandavilli. Software intern at Rexity, math at Waterloo, Hack the North winner."></a>
 
-I study math at the University of Waterloo and work as a software engineering intern at Rexity, where I own the backend of a coding practice platform built on real bugs.
+<p align="center">
+<a href="https://sai-sys-cmd.github.io/"><img src="images/b-site.webp" width="132" alt="My website"></a>
+<a href="https://www.linkedin.com/in/sai-sk/"><img src="images/b-linkedin.webp" width="118" alt="LinkedIn"></a>
+<a href="https://devpost.com/Sai-sys-cmd"><img src="images/b-devpost.webp" width="118" alt="Devpost"></a>
+<a href="mailto:khandavillisaisrinivas@gmail.com"><img src="images/b-email.webp" width="98" alt="Email"></a>
+</p>
 
-**[Website](https://sai-sys-cmd.github.io/)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sai-sk/) &nbsp;&nbsp; [Devpost](https://devpost.com/Sai-sys-cmd) &nbsp;&nbsp; [Email](mailto:khandavillisaisrinivas@gmail.com)
+I like building things from the bottom up, so I wrote an operating system. **[It's running on my website](https://sai-sys-cmd.github.io/)**, and you can play Snake on it.
 
-## I wrote an operating system
+<a href="https://devpost.com/software/deepsint"><img src="images/won.webp" width="100%" alt="Winner at Hack the North 2025, Best Use of Cohere API, with Deepsint"></a>
 
-<a href="https://sai-sys-cmd.github.io/Dark-Operating-System/"><img src="https://raw.githubusercontent.com/Sai-sys-cmd/Dark-Operating-System/main/docs/demo.gif" width="100%" alt="DarkOS running shell commands, then Snake and Pong"></a>
+## Experience
 
-DarkOS is a 64-bit kernel in C and assembly, with multitasking, separate memory for every program, files that survive a restart, and a shell with 41 commands. **[Boot it in your browser](https://sai-sys-cmd.github.io/Dark-Operating-System/)** or [read the code](https://github.com/Sai-sys-cmd/Dark-Operating-System).
+<p align="center">
+<a href="https://sai-sys-cmd.github.io/#experience"><img src="images/job-rexity.webp" width="416" alt="Software Engineering Intern at Rexity, November 2026 to now"></a>
+<a href="https://sai-sys-cmd.github.io/#experience"><img src="images/job-waterloo.webp" width="416" alt="Honours Mathematics, Co-op, at the University of Waterloo, 2026 to 2031"></a>
+<a href="https://sai-sys-cmd.github.io/#experience"><img src="images/job-obotz.webp" width="416" alt="Robotics and Programming Intern at OBOTZ Robotics and Coding, October 2025 to August 2026"></a>
+<a href="https://sai-sys-cmd.github.io/#experience"><img src="images/job-digipix.webp" width="416" alt="AI and Software Development Intern at DigiPix, July to August 2025"></a>
+<a href="https://sai-sys-cmd.github.io/#experience"><img src="images/job-ydc.webp" width="416" alt="Math and Computer Science Tutor at Youth Dream Canada, January to November 2025"></a>
+<a href="https://sai-sys-cmd.github.io/#experience"><img src="images/job-ftc.webp" width="416" alt="FTC Robotics, FIRST Tech Challenge, September 2022 to June 2026"></a>
+</p>
 
-## Other things I've built
+## Projects
 
-| [whoami](https://github.com/Sai-sys-cmd/whoami) | [Ridgeline](https://github.com/Sai-sys-cmd/ridgeline) | [StockFolio](https://github.com/Sai-sys-cmd/StockFolio) |
-| :-- | :-- | :-- |
-| <a href="https://whoami.sai-sys-cmd.workers.dev"><img src="images/whoami.webp" alt="A whoami chat room"></a> | <a href="https://sai-sys-cmd.github.io/ridgeline/"><img src="images/ridgeline.webp" alt="A week of weather drawn as mountains"></a> | <a href="https://stockfolio-tracker.vercel.app/"><img src="images/stockfolio.webp" alt="The StockFolio dashboard"></a> |
-| Encrypted chat rooms with no accounts that delete themselves. TypeScript, React, Cloudflare Workers. | The week's weather as a mountain range. Plain JavaScript and canvas. | Pretend money, real prices, and the S&P 500 to beat. React and Flask. |
+<p align="center">
+<a href="https://sai-sys-cmd.github.io/Dark-Operating-System/"><img src="images/project-darkos.webp" width="416" alt="DarkOS: my own 64-bit operating system. It boots in your browser."></a>
+<a href="https://whoami.sai-sys-cmd.workers.dev"><img src="images/project-whoami.webp" width="416" alt="whoami: encrypted chat rooms with no accounts that delete themselves."></a>
+<a href="https://sai-sys-cmd.github.io/ridgeline/"><img src="images/project-ridgeline.webp" width="416" alt="Ridgeline: the week's weather, drawn as a mountain range."></a>
+<a href="https://stockfolio-tracker.vercel.app/"><img src="images/project-stockfolio.webp" width="416" alt="StockFolio: pretend money, real prices, and the S&amp;P 500 to beat."></a>
+<a href="https://github.com/Sai-sys-cmd/crypto-arbitrage-detector"><img src="images/project-arbitrage.webp" width="416" alt="Crypto arbitrage detector: finds loops across Kraken and Coinbase that beat the fees. In progress."></a>
+<a href="https://devpost.com/software/deepsint"><img src="images/project-deepsint.webp" width="416" alt="Deepsint: one username in, one profile out. Won Best Use of Cohere API at Hack the North."></a>
+</p>
 
-- **[Crypto arbitrage detector](https://github.com/Sai-sys-cmd/crypto-arbitrage-detector)** streams live order books from Kraken and Coinbase and looks for loops that make money after fees. Java and Spring Boot, in progress.
-- **[Deepsint](https://devpost.com/software/deepsint)** turns a username into one profile with sources. Won Best Use of Cohere API at Hack the North 2025 with a team of four.
+Code: [DarkOS](https://github.com/Sai-sys-cmd/Dark-Operating-System), [whoami](https://github.com/Sai-sys-cmd/whoami), [Ridgeline](https://github.com/Sai-sys-cmd/ridgeline), [StockFolio](https://github.com/Sai-sys-cmd/StockFolio), [crypto arbitrage detector](https://github.com/Sai-sys-cmd/crypto-arbitrage-detector), [Deepsint](https://github.com/Sai-sys-cmd/Deepsint)
 
-## Where I've been
+## What I work with
 
-| Role | When |
-| :-- | :-- |
-| **Rexity**, Software Engineering Intern | Nov 2026 to now |
-| **University of Waterloo**, Honours Mathematics, Co-op | Sep 2026 to now |
-| **OBOTZ Robotics and Coding**, Robotics and Programming Intern | Oct 2025 to Aug 2026 |
-| **DigiPix**, AI and Software Development Intern | Jul to Aug 2025 |
-| **Youth Dream Canada** | Jan to Nov 2025 |
-| **FTC Robotics** | Sep 2022 to Jun 2026 |
+<p align="center">
+<img src="images/skills-1.webp" width="416" alt="Python, Java, TypeScript, JavaScript, C, C++, Racket, Bash, FastAPI, React, Spring Boot, Flask">
+<img src="images/skills-2.webp" width="416" alt="Arduino, PostgreSQL, SQLite, Docker, Linux, Git, GitHub Actions, pytest, JUnit, Stripe, Cloudflare Workers, n8n">
+</p>
