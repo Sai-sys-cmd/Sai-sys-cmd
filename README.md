@@ -1,25 +1,32 @@
-<h1 align="center">Hi 👋, I'm Sai Srinivas Khandavilli</h1>
-<h3 align="center">A UWaterloo first-year interested in technology, AI, robotics, and software development.</h3>
+<a href="https://sai-sys-cmd.github.io/"><img src="images/name.svg" width="100%" alt="Sai Khandavilli"></a>
 
-- 🔭 I’m currently working at **DigiPix Inc. as an AI and Software Developer**
+I study math at the University of Waterloo and work as a software engineering intern at Rexity, where I own the backend of a coding practice platform built on real bugs.
 
-- 👨‍💻 Founder and President of J. Clarke Richardson's **Computer Engineering Club**
+**[Website](https://sai-sys-cmd.github.io/)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sai-sk/) &nbsp;&nbsp; [Devpost](https://devpost.com/Sai-sys-cmd) &nbsp;&nbsp; [Email](mailto:khandavillisaisrinivas@gmail.com)
 
-- 🍁 Attended **Hack the North 2025 at the University of Waterloo**
+## I wrote an operating system
 
-- 👯 I’m looking to collaborate on [Dark Operating System](https://github.com/Sai-sys-cmd/Dark-Operating-System)
+<a href="https://sai-sys-cmd.github.io/Dark-Operating-System/"><img src="https://raw.githubusercontent.com/Sai-sys-cmd/Dark-Operating-System/main/docs/demo.gif" width="100%" alt="DarkOS running shell commands, then Snake and Pong"></a>
 
-- 🌱 Currently learning **ML & AI**
+DarkOS is a 64-bit kernel in C and assembly, with multitasking, separate memory for every program, files that survive a restart, and a shell with 41 commands. **[Boot it in your browser](https://sai-sys-cmd.github.io/Dark-Operating-System/)** or [read the code](https://github.com/Sai-sys-cmd/Dark-Operating-System).
 
-- 📫 How to reach me **khandavillisaisrinivas@gmail.com**
+## Other things I've built
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/15zZZP1MQj-fN3Tw4fD33WozpTfnOGD1d/view](https://drive.google.com/file/d/15zZZP1MQj-fN3Tw4fD33WozpTfnOGD1d/view)
+| [whoami](https://github.com/Sai-sys-cmd/whoami) | [Ridgeline](https://github.com/Sai-sys-cmd/ridgeline) | [StockFolio](https://github.com/Sai-sys-cmd/StockFolio) |
+| :-- | :-- | :-- |
+| <a href="https://whoami.sai-sys-cmd.workers.dev"><img src="images/whoami.webp" alt="A whoami chat room"></a> | <a href="https://sai-sys-cmd.github.io/ridgeline/"><img src="images/ridgeline.webp" alt="A week of weather drawn as mountains"></a> | <a href="https://stockfolio-tracker.vercel.app/"><img src="images/stockfolio.webp" alt="The StockFolio dashboard"></a> |
+| Encrypted chat rooms with no accounts that delete themselves. TypeScript, React, Cloudflare Workers. | The week's weather as a mountain range. Plain JavaScript and canvas. | Pretend money, real prices, and the S&P 500 to beat. React and Flask. |
 
+- **[Crypto arbitrage detector](https://github.com/Sai-sys-cmd/crypto-arbitrage-detector)** streams live order books from Kraken and Coinbase and looks for loops that make money after fees. Java and Spring Boot, in progress.
+- **[Deepsint](https://devpost.com/software/deepsint)** turns a username into one profile with sources. Won Best Use of Cohere API at Hack the North 2025 with a team of four.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/sai-sk/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/sai-sk/" height="30" width="40" /></a>
-</p>
+## Where I've been
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+| Role | When |
+| :-- | :-- |
+| **Rexity**, Software Engineering Intern | Nov 2026 to now |
+| **University of Waterloo**, Honours Mathematics, Co-op | Sep 2026 to now |
+| **OBOTZ Robotics and Coding**, Robotics and Programming Intern | Oct 2025 to Aug 2026 |
+| **DigiPix**, AI and Software Development Intern | Jul to Aug 2025 |
+| **Youth Dream Canada** | Jan to Nov 2025 |
+| **FTC Robotics** | Sep 2022 to Jun 2026 |
