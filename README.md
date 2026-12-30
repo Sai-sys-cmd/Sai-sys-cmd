@@ -9,9 +9,9 @@ Won Best Use of Cohere API @ <a href="https://hackthenorth.com/"><picture><sourc
 
 ### Projects
 
-- **[Deepsint](https://github.com/Sai-sys-cmd/Deepsint)**: one username in, one profile out. Won @ Hack the North. *Python, Cohere*
-- **[Crypto Arbitrage Detector](https://github.com/Sai-sys-cmd/crypto-arbitrage-detector)**: finds and paper trades price gaps between Kraken and Coinbase. *Java, Spring Boot*
-- **[Fine-Tuned Vision Model](https://github.com/Sai-sys-cmd/fine-tuned-vision-model)**: a screenshot of a website goes in, its HTML comes out. Just started. *Python, PyTorch*
-- **[DarkOS](https://github.com/Sai-sys-cmd/Dark-Operating-System)**: a 64-bit operating system from scratch. *C, assembly*
-- **[whoami](https://github.com/Sai-sys-cmd/whoami)**: encrypted chat rooms that delete themselves. *TypeScript, React*
-- **[StockFolio](https://github.com/Sai-sys-cmd/StockFolio)**: pretend money at real stock prices. *React, Flask*
+- **[Deepsint](https://github.com/Sai-sys-cmd/Deepsint)**: type in a username and it finds that person’s other accounts. Won @ Hack the North 2025. *Python, Cohere*
+- **[Crypto Arbitrage Detector](https://github.com/Sai-sys-cmd/crypto-arbitrage-detector)**: watches Kraken and Coinbase for price gaps big enough to beat the fees. *Java, Spring Boot*
+- **[Fine-Tuned Vision Model](https://github.com/Sai-sys-cmd/fine-tuned-vision-model)**: turns a screenshot of a website into HTML. I’m fine-tuning it now. *Python, PyTorch*
+- **[DarkOS](https://github.com/Sai-sys-cmd/Dark-Operating-System)**: an operating system I wrote from scratch. *C, assembly*
+- **[whoami](https://github.com/Sai-sys-cmd/whoami)**: private chat rooms that delete themselves. *TypeScript, React*
+- **[StockFolio](https://github.com/Sai-sys-cmd/StockFolio)**: trade pretend money at real stock prices. *React, Flask*
