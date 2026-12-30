@@ -5,7 +5,7 @@ Software engineering intern @ <picture><source media="(prefers-color-scheme: dar
 Won Best Use of Cohere API @ <a href="https://hackthenorth.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/hackthenorth-dark.png"><img src="images/hackthenorth-light.png" height="27" align="absmiddle" alt="Hack the North 2025"></picture></a><br>
 **Seeking summer 2027 internships**
 
-**[Website](https://saikhandavilli.vercel.app/)** &nbsp;&nbsp; **[Resume](https://saikhandavilli.vercel.app/resume.pdf)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sai-sk/) &nbsp;&nbsp; [Devpost](https://devpost.com/Sai-sys-cmd) &nbsp;&nbsp; [Email](mailto:khandavillisaisrinivas@gmail.com)
+**[Website](https://saiskh.vercel.app/)** &nbsp;&nbsp; **[Resume](https://saiskh.vercel.app/resume.pdf)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sai-sk/) &nbsp;&nbsp; [Devpost](https://devpost.com/Sai-sys-cmd) &nbsp;&nbsp; [Email](mailto:khandavillisaisrinivas@gmail.com)
 
 ### Projects
 
