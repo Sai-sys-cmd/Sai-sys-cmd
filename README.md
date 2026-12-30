@@ -1,12 +1,12 @@
 # Sai Srinivas Khandavilli
 
-Software engineering intern at <img src="images/rexity.svg" height="20" align="top" alt=""> **Rexity** and math student at <img src="images/waterloo.webp" height="20" align="top" alt=""> **Waterloo**. Won Best Use of Cohere API at <img src="images/hackthenorth.webp" height="20" align="top" alt=""> **Hack the North 2025**.
+Software engineering intern @ <picture><source media="(prefers-color-scheme: dark)" srcset="images/rexity-dark.png"><img src="images/rexity-light.png" height="27" align="absmiddle" alt="Rexity"></picture> and math student @ <a href="https://uwaterloo.ca/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/waterloo-dark.png"><img src="images/waterloo-light.png" height="27" align="absmiddle" alt="Waterloo"></picture></a>. Won Best Use of Cohere API @ <a href="https://hackthenorth.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/hackthenorth-dark.png"><img src="images/hackthenorth-light.png" height="27" align="absmiddle" alt="Hack the North 2025"></picture></a>.
 
-**[Website](https://sai-sys-cmd.github.io/personal-website/)** &nbsp;&nbsp; **[Resume](https://sai-sys-cmd.github.io/personal-website/resume.pdf)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sai-sk/) &nbsp;&nbsp; [Devpost](https://devpost.com/Sai-sys-cmd) &nbsp;&nbsp; [Email](mailto:khandavillisaisrinivas@gmail.com)
+**[Website](https://saikhandavilli.vercel.app/)** &nbsp;&nbsp; **[Resume](https://saikhandavilli.vercel.app/resume.pdf)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sai-sk/) &nbsp;&nbsp; [Devpost](https://devpost.com/Sai-sys-cmd) &nbsp;&nbsp; [Email](mailto:khandavillisaisrinivas@gmail.com)
 
 ### Projects
 
-- **[Deepsint](https://github.com/Sai-sys-cmd/Deepsint)**: one username in, one profile out. Won at Hack the North. *Python, Cohere*
+- **[Deepsint](https://github.com/Sai-sys-cmd/Deepsint)**: one username in, one profile out. Won @ Hack the North. *Python, Cohere*
 - **[Crypto Arbitrage Detector](https://github.com/Sai-sys-cmd/crypto-arbitrage-detector)**: finds and paper trades price gaps between Kraken and Coinbase. In progress. *Java, Spring Boot*
 - **[DarkOS](https://github.com/Sai-sys-cmd/Dark-Operating-System)**: a 64-bit operating system from scratch. *C, assembly*
 - **[whoami](https://github.com/Sai-sys-cmd/whoami)**: encrypted chat rooms that delete themselves. *TypeScript, React*
